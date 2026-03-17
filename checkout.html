@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout – Blackout</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <header>...</header>
+  <a href="https://wa.me/233257439927" class="whatsapp-float" target="_blank"></a>
+
+  <main class="container">
+    <h1 class="gold">Checkout</h1>
+    <div class="flex">
+      <div style="flex:2;">
+        <form id="checkout-form" onsubmit="event.preventDefault(); placeOrder()">
+          <input type="text" placeholder="Full Name" id="name" required style="width:100%; margin-bottom:1rem;">
+          <input type="tel" placeholder="Phone" id="phone" required style="width:100%; margin-bottom:1rem;">
+          <textarea placeholder="Address" id="address" required style="width:100%; margin-bottom:1rem;"></textarea>
+          <select id="payment" style="width:100%; margin-bottom:1rem;">
+            <option>Credit Card</option>
+            <option>PayPal</option>
+            <option>Cash on Delivery</option>
+          </select>
+          <button type="submit" class="btn-gold">Confirm Order</button>
+        </form>
+      </div>
+      <div style="flex:1; background:#111; padding:1rem;" id="order-summary"></div>
+    </div>
+  </main>
+
+  <footer>...</footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>
